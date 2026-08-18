@@ -1,12 +1,12 @@
 # Lista 1 - Programação Back-end
 
-## 📚 Sobre a atividade
+## Sobre a atividade
 
 Esta atividade foi desenvolvida na disciplina de **Programação Back-end**, do curso Técnico em Desenvolvimento de Sistemas da Escola SENAI "A. Jacob Lafer".
 
 O objetivo da atividade é praticar conceitos básicos da linguagem **PHP**, utilizando variáveis, operadores, estruturas condicionais, estruturas de repetição, arrays e funções.
 
-## 📝 Atividades
+## Atividades
 
 ### 1. Cálculo de compra
 
